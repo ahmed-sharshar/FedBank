@@ -164,24 +164,6 @@ hospitals, for quick checks.
 Ablations of the paper can be run with `--set`, for example `--set scope=family` (read only the hospital's own
 family), `--set mix=uniform` (fixed peer weights 1/K) or `--set publish_mult=0` (publish uncompressed).
 
-## Expected results
-
-The mean over the 25 hospitals of the final test metrics, as mean ± standard deviation over seeds 1, 2 and 3. These
-values are computed from the paper's runs.
-
-| Stream | Budget | Balanced accuracy | AUROC | Accuracy | Time per run |
-|---|---:|---:|---:|---:|---:|
-| IAMATA-25 | 2% | 57.8 ± 0.4 | 84.2 ± 0.3 | 67.1 ± 0.4 | 1.0 h |
-| IAMATA-25 | 5% | 65.9 ± 0.3 | 89.1 ± 0.4 | 73.2 ± 0.4 | 1.3 h |
-| IAMATA-25 | 10% | 70.0 ± 0.7 | 91.2 ± 0.5 | 76.3 ± 0.4 | 1.6 h |
-| IAMATA-25 | 20% | 74.5 ± 1.2 | 92.7 ± 0.6 | 78.6 ± 0.8 | 1.9 h |
-| IAMATA-25 | 50% | 79.0 ± 0.3 | 94.6 ± 0.1 | 81.8 ± 0.3 | 2.9 h |
-| IAMATA-25 | 100% | 81.4 ± 0.2 | 95.2 ± 0.1 | 83.3 ± 0.3 | 5.2 h |
-| IAMATA-25-B | 2% | 57.1 ± 0.9 | 83.2 ± 0.3 | 66.6 ± 0.3 | 1.1 h |
-| IAMATA-25-B | 5% | 65.1 ± 1.6 | 88.6 ± 0.5 | 72.9 ± 1.4 | 1.3 h |
-| IAMATA-25-B | 10% | 70.0 ± 0.7 | 90.6 ± 0.2 | 76.1 ± 0.7 | 1.6 h |
-
-Times are for one run (25 hospitals) on one RTX 6000 Ada.
 
 ## Reproducibility
 
@@ -195,17 +177,6 @@ workers is part of the augmentation random stream. Each hospital's panel is draw
 These are the image names at the time of the paper's runs (`panel_key_prefix` in the manifest), so the panels do not
 depend on where the data are stored.
 
-## Citation
-
-```bibtex
-@inproceedings{fedbank2027,
-  title     = {Read, Don't Copy: FedBank Shares Published Adapters Across Hospitals Without Co-Training},
-  author    = {Sharshar, Ahmed and Naseeb, Khadija and Guizani, Mohsen},
-  booktitle = {Medical Imaging with Deep Learning (MIDL)},
-  year      = {2027},
-  note      = {under review}
-}
-```
 
 ## License and acknowledgements
 
