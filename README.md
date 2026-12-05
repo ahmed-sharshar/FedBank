@@ -14,7 +14,7 @@ activations, lets a joining hospital **read** every earlier expert into the part
 that carries what it read.
 
 <p align="center">
-  <img src="assets/Method overview.pdf" width="100%" alt="Overview of FedBank">
+  <img src="assets/Method_overview.png" width="100%" alt="Overview of FedBank">
 </p>
 
 ## Method in brief
