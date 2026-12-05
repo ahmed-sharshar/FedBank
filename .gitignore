@@ -1,0 +1,13 @@
+# datasets and run outputs
+data/
+runs/
+*.pt
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+# editors / OS
+.vscode/
+.idea/
+.DS_Store

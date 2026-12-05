@@ -1,0 +1,4 @@
+# IAMATA-25: 25 hospitals (sites) of seven imaging families joining one at a time (the paper's main stream).
+# Every value not listed here is the default of fedbank/config.py (the paper's settings).
+stream: iamata25
+manifest: manifests/iamata25

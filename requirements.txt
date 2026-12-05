@@ -1,0 +1,14 @@
+# Versions used for every result of the paper (Python 3.10, CUDA 12.4). Install PyTorch for your CUDA version first,
+# see https://pytorch.org/get-started/locally/ (e.g. pip install torch==2.5.1 torchvision==0.20.1 --index-url
+# https://download.pytorch.org/whl/cu124), then: pip install -r requirements.txt
+torch==2.5.1
+torchvision==0.20.1
+timm==0.9.8
+huggingface_hub==0.20.3
+safetensors==0.8.0
+numpy==1.26.4
+Pillow==12.3.0
+PyYAML==6.0.2
+
+# tests only
+pytest

@@ -1,0 +1,9 @@
+# Dataset download and preparation only (scripts/datasets); training has its own requirements.
+# Also needed on the system: curl (all downloads).
+numpy
+Pillow==12.3.0            # same JPEG / PNG encoder build as the authors: prepared files are byte-identical
+pydicom==3.0.2            # CXR-RSNA: DICOM -> PNG
+huggingface_hub>=0.20     # SPIDER-breast (gated dataset, streamed with your own Hugging Face login)
+requests                  # SPIDER-breast streaming (a dependency of huggingface_hub)
+gdown>=5                  # optional: TBX11K fallback when the direct Google Drive link fails
+kaggle                    # optional: Kaggle CLI for CXR-RSNA (uses your own API token)

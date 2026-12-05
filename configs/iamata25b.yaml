@@ -1,0 +1,32 @@
+# IAMATA-25-B: the same 25 hospitals in a second joining order (order-robustness study of the paper): descending labelled
+# training images per class (images at @100 / classes), ties by name, so the best-supported site of each family joins
+# first. Hospitals see the same images, panels and augmentations as in IAMATA-25 (all seeds depend on the hospital, not on
+# its position).
+stream: iamata25b
+manifest: manifests/iamata25
+task_order:
+  - CXR-RSNA
+  - CXR-TBX11K
+  - OLIVES-TREX-IRF
+  - CXR-Kermany3
+  - OLIVES-Prime-IRF
+  - ISIC-BCN
+  - Dental-MOPG-Sonia
+  - BUS-BRA
+  - Dental-PanoraDent-MountAdora
+  - Dental-DENTEX
+  - LIMUC
+  - NEH-UT-OCT
+  - SPIDER-breast
+  - ISIC-ViennaModern
+  - MILK10k
+  - Dental-MOPG-IbnSina
+  - GastroVision
+  - PAD-UFES20
+  - ISIC-Rosendahl
+  - DERM12345
+  - ISIC-MSK
+  - OCTDL
+  - BUS-UCLM
+  - HIBA
+  - BUS-BUSI

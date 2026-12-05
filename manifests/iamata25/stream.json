@@ -1,0 +1,1051 @@
+{
+ "name": "iamata25",
+ "image_root": "IAMATA-25",
+ "budget_rule": {
+  "type": "fraction"
+ },
+ "reader": "pil_exif",
+ "rank_seed": 20260904,
+ "note": "IAMATA-25: 25 hospitals (sites) of seven imaging families in joining order; paths are <task>/<file> under <data root>/IAMATA-25",
+ "tasks": [
+  {
+   "name": "ISIC-BCN",
+   "num_classes": 8,
+   "classes": [
+    "MEL",
+    "NV",
+    "BCC",
+    "AK",
+    "BKL",
+    "DF",
+    "VASC",
+    "SCC"
+   ],
+   "canonical_id": 0,
+   "canonical_class_start": 0,
+   "panel_key_prefix": "prepared/ISIC-BCN",
+   "family": "dermatology",
+   "imaging": "dermoscopy",
+   "institution": "Hospital Clinic Barcelona",
+   "city": "Barcelona",
+   "country": "Spain",
+   "source": "ISIC 2019 training set (BCN20000 + HAM10000 + MSK), FLamby Fed-ISIC2019 centre assignment",
+   "split": "seeded lesion-level 80/20 (ISIC lesion_id; FLamby's image-level split shares 1603 lesions between its train and test in this centre)",
+   "train_images_at_100": 9927,
+   "test_images": 2486,
+   "train_per_class": [
+    2285,
+    3365,
+    2247,
+    588,
+    910,
+    99,
+    89,
+    344
+   ],
+   "test_per_class": [
+    572,
+    841,
+    562,
+    149,
+    228,
+    25,
+    22,
+    87
+   ],
+   "train": "task_01_train.csv.gz",
+   "test": "task_01_test.csv.gz"
+  },
+  {
+   "name": "OCTDL",
+   "num_classes": 6,
+   "classes": [
+    "AMD",
+    "DME",
+    "ERM",
+    "NO",
+    "RVO",
+    "VID"
+   ],
+   "canonical_id": 30,
+   "canonical_class_start": 151,
+   "panel_key_prefix": "links/FedBank/images/OCTDL",
+   "family": "retinal OCT",
+   "imaging": "OCT",
+   "institution": "Ufa Eye Research Institute (OCTDL)",
+   "city": "Ufa",
+   "country": "Russia",
+   "source": "OCTDL, Kulyabin et al., Sci Data 2024; Zenodo 10839556 (OCTDL.zip + OCTDL_labels.csv)",
+   "split": "seeded 80/20 group_split by patient_id (no official split)",
+   "train_images_at_100": 1148,
+   "test_images": 293,
+   "train_per_class": [
+    500,
+    115,
+    114,
+    277,
+    82,
+    60
+   ],
+   "test_per_class": [
+    145,
+    29,
+    40,
+    51,
+    15,
+    13
+   ],
+   "train": "task_02_train.csv.gz",
+   "test": "task_02_test.csv.gz"
+  },
+  {
+   "name": "CXR-RSNA",
+   "num_classes": 3,
+   "classes": [
+    "Lung Opacity",
+    "No Lung Opacity / Not Normal",
+    "Normal"
+   ],
+   "canonical_id": 39,
+   "canonical_class_start": 218,
+   "panel_key_prefix": "links/MediCL_v2/RSNA-Pneumonia/images",
+   "family": "chest X-ray",
+   "imaging": "chest X-ray",
+   "institution": "NIH Clinical Center, Bethesda",
+   "country": "USA",
+   "source": "data/MediCL/prepared_v2/RSNA-Pneumonia",
+   "split": "MediCL prepared_v2 patient-level (train+val -> train)",
+   "train_images_at_100": 9000,
+   "test_images": 1800,
+   "train_per_class": [
+    3000,
+    3000,
+    3000
+   ],
+   "test_per_class": [
+    600,
+    600,
+    600
+   ],
+   "train": "task_03_train.csv.gz",
+   "test": "task_03_test.csv.gz"
+  },
+  {
+   "name": "GastroVision",
+   "num_classes": 20,
+   "classes": [
+    "Accessory tools",
+    "Barrett's esophagus",
+    "Blood in lumen",
+    "Cecum",
+    "Colon polyps",
+    "Colorectal cancer",
+    "Duodenal bulb",
+    "Dyed-lifted-polyps",
+    "Dyed-resection-margins",
+    "Esophagitis",
+    "Gastric polyps",
+    "Gastroesophageal_junction_normal z-line",
+    "Ileocecal valve",
+    "Normal esophagus",
+    "Normal mucosa and vascular pattern in the large bowel",
+    "Normal stomach",
+    "Pylorus",
+    "Resected polyps",
+    "Retroflex rectum",
+    "Small bowel_terminal ileum"
+   ],
+   "canonical_id": 33,
+   "canonical_class_start": 179,
+   "panel_key_prefix": "prepared/GastroVision",
+   "family": "GI endoscopy",
+   "imaging": "endoscopy",
+   "institution": "Baerum Hospital + Karolinska University Hospital",
+   "city": "Baerum / Stockholm",
+   "country": "Norway / Sweden",
+   "source": "GastroVision (Jha et al. 2023, OSF 84e7f)",
+   "split": "seeded 80/20 of near-duplicate components (pHash-256 Hamming <= 20; 19 multi-image components); classes with < 40 images dropped",
+   "train_images_at_100": 6299,
+   "test_images": 1573,
+   "train_per_class": [
+    1013,
+    76,
+    137,
+    90,
+    656,
+    111,
+    164,
+    113,
+    197,
+    86,
+    52,
+    264,
+    160,
+    112,
+    1174,
+    775,
+    314,
+    74,
+    54,
+    677
+   ],
+   "test_per_class": [
+    253,
+    19,
+    34,
+    23,
+    164,
+    28,
+    41,
+    28,
+    49,
+    21,
+    13,
+    66,
+    40,
+    28,
+    293,
+    194,
+    79,
+    18,
+    13,
+    169
+   ],
+   "train": "task_04_train.csv.gz",
+   "test": "task_04_test.csv.gz"
+  },
+  {
+   "name": "Dental-DENTEX",
+   "num_classes": 4,
+   "classes": [
+    "caries",
+    "deep_caries",
+    "periapical_lesion",
+    "impacted"
+   ],
+   "canonical_id": 58,
+   "canonical_class_start": 280,
+   "panel_key_prefix": "prepared/Dental-DENTEX",
+   "family": "dental panoramic",
+   "imaging": "dental panoramic",
+   "institution": "DENTEX collection (Turkiye)",
+   "country": "Turkiye",
+   "source": "DENTEX (Hamamci et al. 2023, MICCAI challenge; Zenodo 7812323), quadrant-enumeration-disease subset",
+   "split": "seeded 80/20 by radiograph (all crops of one OPG on one side)",
+   "train_images_at_100": 2264,
+   "test_images": 576,
+   "train_per_class": [
+    1200,
+    462,
+    119,
+    483
+   ],
+   "test_per_class": [
+    300,
+    116,
+    39,
+    121
+   ],
+   "train": "task_05_train.csv.gz",
+   "test": "task_05_test.csv.gz"
+  },
+  {
+   "name": "SPIDER-breast",
+   "num_classes": 18,
+   "classes": [
+    "Adenosis",
+    "Benign phyllodes tumor",
+    "Ductal carcinoma in situ (high-grade)",
+    "Ductal carcinoma in situ (low-grade)",
+    "Fat",
+    "Fibroadenoma",
+    "Fibrocystic changes",
+    "Fibrosis",
+    "Invasive non-special type carcinoma",
+    "Lipogranuloma",
+    "Lobular invasive carcinoma",
+    "Malignant phyllodes tumor",
+    "Necrosis",
+    "Normal ducts",
+    "Normal lobules",
+    "Sclerosing adenosis",
+    "Typical ductal hyperplasia",
+    "Vessels"
+   ],
+   "canonical_id": 27,
+   "canonical_class_start": 126,
+   "panel_key_prefix": "links/PathCL/SPIDER/breast/images",
+   "family": "histopathology",
+   "imaging": "breast histology",
+   "institution": "HistAI (SPIDER collection)",
+   "city": null,
+   "country": null,
+   "source": "manifests/pathcl task SPIDER-breast",
+   "train_images_at_100": 9000,
+   "test_images": 2677,
+   "train_per_class": [
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500
+   ],
+   "test_per_class": [
+    150,
+    150,
+    150,
+    150,
+    150,
+    150,
+    150,
+    150,
+    150,
+    150,
+    150,
+    127,
+    150,
+    150,
+    150,
+    150,
+    150,
+    150
+   ],
+   "train": "task_06_train.csv.gz",
+   "test": "task_06_test.csv.gz"
+  },
+  {
+   "name": "ISIC-Rosendahl",
+   "num_classes": 6,
+   "classes": [
+    "MEL",
+    "NV",
+    "BCC",
+    "AK",
+    "BKL",
+    "SCC"
+   ],
+   "canonical_id": 3,
+   "canonical_class_start": 17,
+   "panel_key_prefix": "prepared/ISIC-Rosendahl",
+   "family": "dermatology",
+   "imaging": "dermoscopy",
+   "institution": "Rosendahl skin-cancer practice",
+   "city": "Queensland",
+   "country": "Australia",
+   "source": "ISIC 2019 training set (BCN20000 + HAM10000 + MSK), FLamby Fed-ISIC2019 centre assignment",
+   "split": "seeded lesion-level 80/20 (ISIC lesion_id; FLamby's image-level split shares 213 lesions between its train and test in this centre)",
+   "train_images_at_100": 1780,
+   "test_images": 446,
+   "train_per_class": [
+    274,
+    642,
+    237,
+    87,
+    392,
+    148
+   ],
+   "test_per_class": [
+    68,
+    161,
+    59,
+    22,
+    98,
+    38
+   ],
+   "train": "task_07_train.csv.gz",
+   "test": "task_07_test.csv.gz"
+  },
+  {
+   "name": "BUS-BRA",
+   "num_classes": 2,
+   "classes": [
+    "benign",
+    "malignant"
+   ],
+   "canonical_id": 47,
+   "canonical_class_start": 240,
+   "panel_key_prefix": "links/MediCL_v2/BUS-BRA/images",
+   "family": "breast ultrasound",
+   "imaging": "breast ultrasound",
+   "institution": "INCA, Rio de Janeiro",
+   "country": "Brazil",
+   "source": "data/MediCL/prepared_v2/BUS-BRA",
+   "split": "MediCL prepared_v2 patient-level (train+val -> train)",
+   "train_images_at_100": 1499,
+   "test_images": 376,
+   "train_per_class": [
+    1014,
+    485
+   ],
+   "test_per_class": [
+    254,
+    122
+   ],
+   "train": "task_08_train.csv.gz",
+   "test": "task_08_test.csv.gz"
+  },
+  {
+   "name": "OLIVES-Prime-IRF",
+   "num_classes": 2,
+   "classes": [
+    "no_IRF",
+    "IRF"
+   ],
+   "canonical_id": 35,
+   "canonical_class_start": 210,
+   "panel_key_prefix": "prepared/OLIVES-Prime-IRF",
+   "family": "retinal OCT",
+   "imaging": "OCT",
+   "institution": "Retina Consultants of Texas (PRIME trial)",
+   "city": "Houston",
+   "country": "USA",
+   "source": "OLIVES (Prabhushankar et al. 2022, Zenodo 7105232), ml_centric biomarker labels",
+   "split": "seeded patient-level 80/20; label = biomarker 'Fluid (IRF)' of the B-scan",
+   "train_images_at_100": 3087,
+   "test_images": 784,
+   "train_per_class": [
+    2338,
+    749
+   ],
+   "test_per_class": [
+    606,
+    178
+   ],
+   "train": "task_09_train.csv.gz",
+   "test": "task_09_test.csv.gz"
+  },
+  {
+   "name": "CXR-TBX11K",
+   "num_classes": 3,
+   "classes": [
+    "healthy",
+    "sick_non_tb",
+    "tb"
+   ],
+   "canonical_id": 41,
+   "canonical_class_start": 224,
+   "panel_key_prefix": "prepared/CXR-TBX11K",
+   "family": "chest X-ray",
+   "imaging": "chest X-ray",
+   "institution": "TBX11K collection (China)",
+   "country": "China",
+   "source": "TBX11K (Liu et al. 2020, CVPR; github.com/yun-liu/Tuberculosis, Google Drive release)",
+   "split": "official TBX11K_train -> train, TBX11K_val -> test (image-level; no patient ids published)",
+   "train_images_at_100": 6600,
+   "test_images": 1800,
+   "train_per_class": [
+    3000,
+    3000,
+    600
+   ],
+   "test_per_class": [
+    800,
+    800,
+    200
+   ],
+   "train": "task_10_train.csv.gz",
+   "test": "task_10_test.csv.gz"
+  },
+  {
+   "name": "DERM12345",
+   "num_classes": 8,
+   "classes": [
+    "nevus",
+    "melanoma",
+    "basal_cell_carcinoma",
+    "squamous_cell_carcinoma",
+    "actinic_keratosis",
+    "benign_keratosis",
+    "dermatofibroma",
+    "vascular_lesion"
+   ],
+   "canonical_id": 7,
+   "canonical_class_start": 34,
+   "panel_key_prefix": "links/FedBank/images/DERM12345",
+   "family": "dermatology",
+   "imaging": "dermoscopy",
+   "institution": "3 dermatology centres (DERM12345)",
+   "city": null,
+   "country": "Turkiye",
+   "source": "DERM12345 (Yilmaz et al. 2024, Sci. Data), ISIC archive collection 399 via the public ISIC API",
+   "split": "seeded 80/20 split of whole patients (group_split on clinical.patient_id)",
+   "train_images_at_100": 2308,
+   "test_images": 636,
+   "train_per_class": [
+    500,
+    324,
+    348,
+    248,
+    43,
+    500,
+    133,
+    212
+   ],
+   "test_per_class": [
+    150,
+    76,
+    75,
+    55,
+    15,
+    149,
+    46,
+    70
+   ],
+   "train": "task_11_train.csv.gz",
+   "test": "task_11_test.csv.gz"
+  },
+  {
+   "name": "LIMUC",
+   "num_classes": 4,
+   "classes": [
+    "Mayo0",
+    "Mayo1",
+    "Mayo2",
+    "Mayo3"
+   ],
+   "canonical_id": 32,
+   "canonical_class_start": 175,
+   "panel_key_prefix": "links/FedBank/images/LIMUC",
+   "family": "GI endoscopy",
+   "imaging": "endoscopy",
+   "institution": "Marmara University School of Medicine",
+   "city": "Istanbul",
+   "country": "Turkiye",
+   "source": "LIMUC (Labeled Images for Ulcerative Colitis), Polat et al. 2022; Zenodo 5827695 (patient_based_classified_images.zip)",
+   "split": "seeded 80/20 group_split by patient folder (the official test_set.zip renames files, so it cannot be mapped to patients from this archive)",
+   "train_images_at_100": 2000,
+   "test_images": 600,
+   "train_per_class": [
+    500,
+    500,
+    500,
+    500
+   ],
+   "test_per_class": [
+    150,
+    150,
+    150,
+    150
+   ],
+   "train": "task_12_train.csv.gz",
+   "test": "task_12_test.csv.gz"
+  },
+  {
+   "name": "Dental-MOPG-Sonia",
+   "num_classes": 6,
+   "classes": [
+    "broken_down_tooth",
+    "caries",
+    "crown",
+    "missing_tooth",
+    "root_canal_treated",
+    "wisdom_tooth"
+   ],
+   "canonical_id": 55,
+   "canonical_class_start": 266,
+   "panel_key_prefix": "prepared/Dental-MOPG-Sonia",
+   "family": "dental panoramic",
+   "imaging": "dental panoramic",
+   "institution": "Sonia Nursing Home",
+   "city": "Tangail",
+   "country": "Bangladesh",
+   "source": "MOPG-7 v2 (Mendeley Data t66ytdrhf2, doi:10.17632/t66ytdrhf2.2), YOLO boxes",
+   "split": "seeded 80/20 by radiograph (all crops of one OPG on one side)",
+   "train_images_at_100": 5089,
+   "test_images": 1290,
+   "train_per_class": [
+    448,
+    812,
+    1093,
+    1200,
+    1049,
+    487
+   ],
+   "test_per_class": [
+    117,
+    206,
+    283,
+    300,
+    262,
+    122
+   ],
+   "train": "task_13_train.csv.gz",
+   "test": "task_13_test.csv.gz"
+  },
+  {
+   "name": "MILK10k",
+   "num_classes": 10,
+   "classes": [
+    "AKIEC",
+    "BCC",
+    "BEN_OTH",
+    "BKL",
+    "DF",
+    "INF",
+    "MEL",
+    "NV",
+    "SCCKA",
+    "VASC"
+   ],
+   "canonical_id": 9,
+   "canonical_class_start": 48,
+   "panel_key_prefix": "prepared/MILK10k",
+   "family": "dermatology",
+   "imaging": "dermoscopy",
+   "institution": "MILK study consortium (led from Australia)",
+   "city": null,
+   "country": "Australia",
+   "source": "MILK10k (ISIC 2025), dermoscopic images only",
+   "split": "seeded lesion-level 80/20 (one dermoscopic image per lesion)",
+   "train_images_at_100": 4185,
+   "test_images": 1046,
+   "train_per_class": [
+    242,
+    2018,
+    35,
+    435,
+    42,
+    40,
+    360,
+    597,
+    378,
+    38
+   ],
+   "test_per_class": [
+    61,
+    504,
+    9,
+    109,
+    10,
+    10,
+    90,
+    149,
+    95,
+    9
+   ],
+   "train": "task_14_train.csv.gz",
+   "test": "task_14_test.csv.gz"
+  },
+  {
+   "name": "BUS-UCLM",
+   "num_classes": 3,
+   "classes": [
+    "normal",
+    "benign",
+    "malignant"
+   ],
+   "canonical_id": 48,
+   "canonical_class_start": 242,
+   "panel_key_prefix": "prepared/BUS-UCLM",
+   "family": "breast ultrasound",
+   "imaging": "breast ultrasound",
+   "institution": "HGU Ciudad Real (University of Castilla-La Mancha)",
+   "country": "Spain",
+   "source": "BUS-UCLM (Vallez et al. 2025, Mendeley Data 7fvgj4jsp7 v3)",
+   "split": "seeded patient-level 80/20 (4-letter file prefix = patient, 38 patients)",
+   "train_images_at_100": 541,
+   "test_images": 142,
+   "train_per_class": [
+    329,
+    139,
+    73
+   ],
+   "test_per_class": [
+    90,
+    35,
+    17
+   ],
+   "train": "task_15_train.csv.gz",
+   "test": "task_15_test.csv.gz"
+  },
+  {
+   "name": "NEH-UT-OCT",
+   "num_classes": 3,
+   "classes": [
+    "NORMAL",
+    "DRUSEN",
+    "CNV"
+   ],
+   "canonical_id": 29,
+   "canonical_class_start": 148,
+   "panel_key_prefix": "links/FedBank/images/NEH-UT-OCT",
+   "family": "retinal OCT",
+   "imaging": "OCT",
+   "institution": "Noor Eye Hospital",
+   "city": "Tehran",
+   "country": "Iran",
+   "source": "NEH-UT 2021 retinal OCT, Sotoudeh-Paima et al. 2022; Mendeley 8kt969dhx6 v2 (NEH-UT.zip)",
+   "split": "seeded 80/20 group_split by case (volume class folder + case id; ids restart per class folder)",
+   "train_images_at_100": 1500,
+   "test_images": 448,
+   "train_per_class": [
+    500,
+    500,
+    500
+   ],
+   "test_per_class": [
+    150,
+    150,
+    148
+   ],
+   "train": "task_16_train.csv.gz",
+   "test": "task_16_test.csv.gz"
+  },
+  {
+   "name": "CXR-Kermany3",
+   "num_classes": 3,
+   "classes": [
+    "normal",
+    "bacterial_pneumonia",
+    "viral_pneumonia"
+   ],
+   "canonical_id": 40,
+   "canonical_class_start": 221,
+   "panel_key_prefix": "links/MediCL_plus/Kermany-CXR/images",
+   "family": "chest X-ray",
+   "imaging": "chest X-ray",
+   "institution": "Guangzhou Women and Children's Medical Center",
+   "country": "China",
+   "source": "Kermany et al. 2018 (Cell), Mendeley rscbjbr9sj v2 ChestXRay2017.zip (data/MediCL/plus/Kermany-CXR)",
+   "split": "pooled official train+test, seeded 80/20 by file-name patient key (personN / IM-NNNN)",
+   "train_images_at_100": 4659,
+   "test_images": 1165,
+   "train_per_class": [
+    1263,
+    2208,
+    1188
+   ],
+   "test_per_class": [
+    316,
+    552,
+    297
+   ],
+   "train": "task_17_train.csv.gz",
+   "test": "task_17_test.csv.gz"
+  },
+  {
+   "name": "HIBA",
+   "num_classes": 6,
+   "classes": [
+    "nevus",
+    "melanoma",
+    "basal_cell_carcinoma",
+    "squamous_cell_carcinoma",
+    "actinic_keratosis",
+    "benign_keratosis"
+   ],
+   "canonical_id": 6,
+   "canonical_class_start": 28,
+   "panel_key_prefix": "links/FedBank/images/HIBA",
+   "family": "dermatology",
+   "imaging": "dermoscopy",
+   "institution": "Hospital Italiano de Buenos Aires",
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "source": "HIBA skin lesions (Ricci Lara et al. 2023, Sci. Data), ISIC archive collection 251 via the public ISIC API",
+   "split": "seeded 80/20 split of whole patients (group_split on clinical.patient_id)",
+   "train_images_at_100": 946,
+   "test_images": 243,
+   "train_per_class": [
+    439,
+    150,
+    183,
+    93,
+    29,
+    52
+   ],
+   "test_per_class": [
+    109,
+    44,
+    45,
+    18,
+    17,
+    10
+   ],
+   "train": "task_18_train.csv.gz",
+   "test": "task_18_test.csv.gz"
+  },
+  {
+   "name": "ISIC-MSK",
+   "num_classes": 3,
+   "classes": [
+    "MEL",
+    "NV",
+    "BKL"
+   ],
+   "canonical_id": 4,
+   "canonical_class_start": 23,
+   "panel_key_prefix": "prepared/ISIC-MSK",
+   "family": "dermatology",
+   "imaging": "dermoscopy",
+   "institution": "Memorial Sloan Kettering Cancer Center",
+   "city": "New York",
+   "country": "USA",
+   "source": "ISIC 2019 training set (BCN20000 + HAM10000 + MSK), FLamby Fed-ISIC2019 centre assignment",
+   "split": "seeded lesion-level 80/20 (ISIC lesion_id; FLamby's image-level split shares 3 lesions between its train and test in this centre)",
+   "train_images_at_100": 655,
+   "test_images": 164,
+   "train_per_class": [
+    172,
+    332,
+    151
+   ],
+   "test_per_class": [
+    43,
+    83,
+    38
+   ],
+   "train": "task_19_train.csv.gz",
+   "test": "task_19_test.csv.gz"
+  },
+  {
+   "name": "Dental-PanoraDent-MountAdora",
+   "num_classes": 5,
+   "classes": [
+    "caries",
+    "impacted_third_molar",
+    "missing_tooth",
+    "retained_root",
+    "root_canal_treated"
+   ],
+   "canonical_id": 54,
+   "canonical_class_start": 261,
+   "panel_key_prefix": "prepared/Dental-PanoraDent-MountAdora",
+   "family": "dental panoramic",
+   "imaging": "dental panoramic",
+   "institution": "Mount Adora Hospital",
+   "city": "Sylhet",
+   "country": "Bangladesh",
+   "source": "PanoraDent v1 (Mendeley Data 2w8ppb94s4, Data in Brief), YOLO boxes",
+   "split": "seeded 80/20 by radiograph (one OPG per patient; all its crops on one side)",
+   "train_images_at_100": 3465,
+   "test_images": 881,
+   "train_per_class": [
+    675,
+    501,
+    1200,
+    445,
+    644
+   ],
+   "test_per_class": [
+    174,
+    125,
+    300,
+    114,
+    168
+   ],
+   "train": "task_20_train.csv.gz",
+   "test": "task_20_test.csv.gz"
+  },
+  {
+   "name": "OLIVES-TREX-IRF",
+   "num_classes": 2,
+   "classes": [
+    "no_IRF",
+    "IRF"
+   ],
+   "canonical_id": 36,
+   "canonical_class_start": 212,
+   "panel_key_prefix": "prepared/OLIVES-TREX-IRF",
+   "family": "retinal OCT",
+   "imaging": "OCT",
+   "institution": "Retina Consultants of Texas (TREX-DME trial)",
+   "city": "Houston",
+   "country": "USA",
+   "source": "OLIVES (Prabhushankar et al. 2022, Zenodo 7105232), ml_centric biomarker labels",
+   "split": "seeded patient-level 80/20; label = biomarker 'Fluid (IRF)' of the B-scan",
+   "train_images_at_100": 4067,
+   "test_images": 1176,
+   "train_per_class": [
+    1640,
+    2427
+   ],
+   "test_per_class": [
+    580,
+    596
+   ],
+   "train": "task_21_train.csv.gz",
+   "test": "task_21_test.csv.gz"
+  },
+  {
+   "name": "BUS-BUSI",
+   "num_classes": 3,
+   "classes": [
+    "normal",
+    "benign",
+    "malignant"
+   ],
+   "canonical_id": 50,
+   "canonical_class_start": 247,
+   "panel_key_prefix": "prepared/BUS-BUSI",
+   "family": "breast ultrasound",
+   "imaging": "breast ultrasound",
+   "institution": "Baheya Hospital, Cairo",
+   "country": "Egypt",
+   "source": "BUSI (Al-Dhabyani et al. 2020), curated duplicate-free release Zenodo 19047974",
+   "split": "seeded 80/20 of near-duplicate components (pHash-256 Hamming <= 20; no patient ids published)",
+   "train_images_at_100": 360,
+   "test_images": 90,
+   "train_per_class": [
+    51,
+    178,
+    131
+   ],
+   "test_per_class": [
+    13,
+    44,
+    33
+   ],
+   "train": "task_22_train.csv.gz",
+   "test": "task_22_test.csv.gz"
+  },
+  {
+   "name": "PAD-UFES20",
+   "num_classes": 6,
+   "classes": [
+    "ACK",
+    "BCC",
+    "MEL",
+    "NEV",
+    "SCC",
+    "SEK"
+   ],
+   "canonical_id": 8,
+   "canonical_class_start": 42,
+   "panel_key_prefix": "links/MediCL_v2/PAD-UFES20/images",
+   "family": "dermatology",
+   "imaging": "dermatology (smartphone clinical)",
+   "institution": "Federal University of Espirito Santo",
+   "city": "Vitoria",
+   "country": "Brazil",
+   "source": "data/MediCL/prepared_v2/PAD-UFES20",
+   "split": "MediCL prepared_v2 patient-level (train+val -> train)",
+   "train_images_at_100": 1815,
+   "test_images": 454,
+   "train_per_class": [
+    578,
+    667,
+    42,
+    194,
+    147,
+    187
+   ],
+   "test_per_class": [
+    145,
+    166,
+    10,
+    49,
+    37,
+    47
+   ],
+   "train": "task_23_train.csv.gz",
+   "test": "task_23_test.csv.gz"
+  },
+  {
+   "name": "Dental-MOPG-IbnSina",
+   "num_classes": 6,
+   "classes": [
+    "broken_down_tooth",
+    "caries",
+    "crown",
+    "missing_tooth",
+    "root_canal_treated",
+    "wisdom_tooth"
+   ],
+   "canonical_id": 56,
+   "canonical_class_start": 272,
+   "panel_key_prefix": "prepared/Dental-MOPG-IbnSina",
+   "family": "dental panoramic",
+   "imaging": "dental panoramic",
+   "institution": "Ibn Sina D. Lab & Consultation Center",
+   "city": "Dayaganj, Dhaka",
+   "country": "Bangladesh",
+   "source": "MOPG-7 v2 (Mendeley Data t66ytdrhf2, doi:10.17632/t66ytdrhf2.2), YOLO boxes",
+   "split": "seeded 80/20 by radiograph (all crops of one OPG on one side)",
+   "train_images_at_100": 1921,
+   "test_images": 497,
+   "train_per_class": [
+    146,
+    252,
+    414,
+    514,
+    435,
+    160
+   ],
+   "test_per_class": [
+    36,
+    69,
+    104,
+    129,
+    114,
+    45
+   ],
+   "train": "task_24_train.csv.gz",
+   "test": "task_24_test.csv.gz"
+  },
+  {
+   "name": "ISIC-ViennaModern",
+   "num_classes": 6,
+   "classes": [
+    "MEL",
+    "NV",
+    "BCC",
+    "BKL",
+    "DF",
+    "VASC"
+   ],
+   "canonical_id": 2,
+   "canonical_class_start": 11,
+   "panel_key_prefix": "prepared/ISIC-ViennaModern",
+   "family": "dermatology",
+   "imaging": "dermoscopy",
+   "institution": "Medical University of Vienna",
+   "city": "Vienna",
+   "country": "Austria",
+   "source": "ISIC 2019 training set (BCN20000 + HAM10000 + MSK), FLamby Fed-ISIC2019 centre assignment",
+   "split": "seeded lesion-level 80/20 (ISIC lesion_id; FLamby's image-level split shares 434 lesions between its train and test in this centre)",
+   "train_images_at_100": 2662,
+   "test_images": 669,
+   "train_per_class": [
+    543,
+    1466,
+    168,
+    379,
+    41,
+    65
+   ],
+   "test_per_class": [
+    137,
+    366,
+    43,
+    96,
+    10,
+    17
+   ],
+   "train": "task_25_train.csv.gz",
+   "test": "task_25_test.csv.gz"
+  }
+ ],
+ "families": [
+  "GI endoscopy",
+  "breast ultrasound",
+  "chest X-ray",
+  "dental panoramic",
+  "dermatology",
+  "histopathology",
+  "retinal OCT"
+ ]
+}
